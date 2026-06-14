@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Production builds
+dist/
+dist-ssr/
+*.local
+build/
+
+# Environment configurations (Crucial: hides your GEMINI_API_KEY)
+.env
+.env*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
